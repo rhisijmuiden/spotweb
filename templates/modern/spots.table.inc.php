@@ -411,6 +411,9 @@ if ($show_nzbhandler_button) { ?>
 				<input type="hidden" id="perPage" value="<?php echo $currentSession['user']['prefs']['perpage'] ?>">
 				<input type="hidden" id="nextPage" value="<?php echo $nextPage; ?>">
 				<input type="hidden" id="getURL" value="<?php echo $tplHelper->convertSortToQueryParams().$tplHelper->convertFilterToQueryParams(); ?>">
+<?php if ($nextPage > 0) { ?>
+				<div class="tablePager"><a class="loadMore" href="?direction=next&amp;pagenr=<?php echo $nextPage.$tplHelper->convertSortToQueryParams().$tplHelper->convertFilterToQueryParams(); ?>" data-label="<?php echo htmlspecialchars(_('Load more'), ENT_QUOTES, 'UTF-8'); ?>" data-loading="<?php echo htmlspecialchars(_('Loading...'), ENT_QUOTES, 'UTF-8'); ?>" data-retry="<?php echo htmlspecialchars(_('Could not load more spots, try again'), ENT_QUOTES, 'UTF-8'); ?>"><?php echo _('Load more'); ?></a></div>
+<?php } ?>
 <?php } ?>
 			
 			</div>

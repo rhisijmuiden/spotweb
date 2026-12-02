@@ -7,6 +7,10 @@ see **[docs/CHANGES.md](docs/CHANGES.md)** (🇳🇱 [Nederlands](docs/CHANGES.n
 "Schema" means the database changes: run `php bin/upgrade-db.php` (or update
 from *Admin → About & updates*, which does it for you) after updating.
 
+## 2026-12-02
+
+- [#26](https://github.com/rhisijmuiden/spotweb/pull/26) Spot list (table view): *Load more* keeps the search. It dropped all but the last search filter, so it loaded other spots instead of the next search results; pages are no longer loaded twice, the button shows *Loading...* and hides after the last page.
+
 ## 2026-11-21
 
 - [#25](https://github.com/rhisijmuiden/spotweb/pull/25) Proxmox LXC template: nginx site was missing from the template (file name was git-ignored), files keep root ownership, SSH starts after its host keys exist.
