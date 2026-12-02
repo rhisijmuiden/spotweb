@@ -3505,3 +3505,12 @@ msgstr "Sleep om de kolombreedte aan te passen, dubbelklik om te herstellen"
 
 msgid "Reset column widths"
 msgstr "Kolombreedtes herstellen"
+
+msgid "Load more"
+msgstr "Meer laden"
+
+msgid "Loading..."
+msgstr "Laden..."
+
+msgid "Could not load more spots, try again"
+msgstr "Meer spots laden lukte niet, probeer opnieuw"

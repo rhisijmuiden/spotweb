@@ -181,6 +181,10 @@ function closeDetails(scrollLocation) {
 
 // Laadt nieuwe spots in overzicht wanneer de onderkant wordt bereikt
 function attachInfiniteScroll() {
+	// the modern table view has its own "Load more" (table-enhance.js); loading here as well added every page twice
+	if (window.swTableLoadMore || ($('table.spots').length && !$('.cardsGrid').length)) {
+		return;
+	}
 	//ready
 // console.time("2nd-ready");
 	var pagenr = $('#nextPage').val();
